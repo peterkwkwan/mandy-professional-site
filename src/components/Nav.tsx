@@ -25,7 +25,7 @@ export function Nav() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-[background,box-shadow,backdrop-filter] duration-300 ${
         scrolled || open
-          ? "bg-paper/90 shadow-[0_1px_0_var(--line)] backdrop-blur-md"
+          ? "bg-paper shadow-[0_1px_0_var(--line)]"
           : "bg-transparent"
       }`}
     >
@@ -102,7 +102,7 @@ export function Nav() {
 
       <div
         id="mobile-nav"
-        className={`fixed inset-0 top-16 bg-paper/98 backdrop-blur-md transition-[opacity,visibility] duration-300 md:hidden ${
+        className={`fixed inset-0 top-16 z-40 bg-paper transition-[opacity,visibility] duration-300 md:hidden ${
           open
             ? "visible opacity-100"
             : "invisible pointer-events-none opacity-0"
