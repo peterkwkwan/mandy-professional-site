@@ -25,8 +25,9 @@ export function Contact() {
             Ready to enquire? Message Mandy on WhatsApp.
           </h2>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            Share a little about what you’re looking for — clinic or home visit
-            preferences welcome. This is an enquiry channel, not live booking.
+            Share a little about what you’re looking for — private clinic
+            consult or home visit preferences across Hong Kong are welcome. This
+            is an enquiry channel, not live booking.
           </p>
         </Reveal>
 
@@ -44,7 +45,9 @@ export function Contact() {
               >
                 {WHATSAPP_DISPLAY}
               </a>
-              <p className="mt-3 text-sm text-muted">Hong Kong · English</p>
+              <p className="mt-3 text-sm text-muted">
+                Private clinic &amp; home visits · Hong Kong · English
+              </p>
             </div>
 
             <a

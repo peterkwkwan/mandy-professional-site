@@ -1,11 +1,6 @@
 import Image from "next/image";
 import { Reveal } from "@/components/Reveal";
-
-const CREDENTIALS = [
-  "Bachelor of Science — Physiology, McGill University",
-  "Doctor of Physiotherapy, University of Melbourne",
-  "Women’s Health Practitioner",
-] as const;
+import { CREDENTIALS } from "@/lib/constants";
 
 export function About() {
   return (
@@ -28,7 +23,7 @@ export function About() {
           <div className="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-[1.5rem] bg-mist shadow-[0_24px_60px_-28px_rgba(16,35,63,0.45)] lg:mx-0">
             <Image
               src="/images/mandy-headshot.png"
-              alt="Close-up portrait of Mandy Shum"
+              alt="Portrait of Mandy Shum, women’s health physiotherapist in Hong Kong"
               fill
               sizes="(max-width: 1024px) 90vw, 420px"
               className="object-cover object-top"
@@ -51,16 +46,20 @@ export function About() {
 
           <Reveal delayMs={80}>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-              Mandy works with women through pregnancy, postpartum, and pelvic
-              floor recovery — and supports clients with general musculoskeletal
-              concerns when movement feels harder than it should. Sessions are
-              available in clinic or at home across Hong Kong, shaped around
+              Mandy Shum is a Hong Kong physiotherapist working with women
+              through pregnancy, postpartum, and pelvic floor recovery — and
+              supporting clients with general musculoskeletal concerns when
+              movement feels harder than it should. Sessions are available in a
+              private clinic or as home visits across Hong Kong, shaped around
               what you need next.
             </p>
           </Reveal>
 
           <Reveal delayMs={140}>
-            <ul className="mt-8 space-y-3 border-t border-line pt-8">
+            <ul
+              aria-label="Credentials and qualifications"
+              className="mt-8 space-y-3 border-t border-line pt-8"
+            >
               {CREDENTIALS.map((item) => (
                 <li
                   key={item}

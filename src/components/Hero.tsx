@@ -5,13 +5,14 @@ export function Hero() {
   return (
     <section
       id="top"
+      aria-labelledby="hero-heading"
       className="relative isolate flex min-h-[100svh] items-end overflow-hidden"
     >
       <Image
         src="/images/mandy-standing.png"
-        alt="Mandy Shum standing in a bright clinic lobby"
+        alt="Mandy Shum, women’s health physiotherapist in Hong Kong, standing in a bright clinic lobby"
         fill
-        priority
+        preload
         sizes="100vw"
         className="object-cover object-[center_8%] sm:object-[center_12%]"
       />
@@ -35,10 +36,11 @@ export function Hero() {
           {SITE_TAGLINE}
         </p>
         <h1
+          id="hero-heading"
           className="animate-fade-up mt-8 max-w-xl font-display text-3xl leading-tight text-white sm:text-4xl md:text-[2.75rem]"
           style={{ animationDelay: "140ms" }}
         >
-          Women’s health physiotherapy, rooted in calm, capable care.
+          Women’s health physiotherapy in Hong Kong — calm, capable care.
         </h1>
         <p
           className="animate-fade-up mt-5 max-w-lg text-base leading-relaxed text-white/88 sm:text-lg"

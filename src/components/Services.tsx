@@ -5,13 +5,13 @@ const SERVICES = [
     title: "Women’s health physiotherapy",
     emphasis: true,
     description:
-      "Support through pregnancy, postpartum recovery, and pelvic floor care — helping you rebuild strength, comfort, and confidence in everyday movement.",
+      "Support through pregnancy, postpartum recovery, and pelvic floor physiotherapy — helping you rebuild strength, comfort, and confidence in everyday movement.",
   },
   {
     title: "Musculoskeletal physiotherapy",
     emphasis: false,
     description:
-      "High-level assessment and treatment for joint, muscle, and movement concerns — so you can return to the activities that matter.",
+      "Individualised assessment and physiotherapy for joint, muscle, and movement concerns — so you can return to the activities that matter.",
   },
 ] as const;
 
@@ -40,11 +40,13 @@ export function Services() {
             id="services-heading"
             className="mt-3 max-w-2xl font-display text-3xl leading-tight sm:text-4xl"
           >
-            Care focused on women’s health — with MSK support when you need it.
+            Women’s health physiotherapy — with musculoskeletal support when you
+            need it.
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/75 sm:text-lg">
-            A clear starting point for enquiries. Mandy will help you understand
-            what fits your situation after you reach out.
+            Available via private clinic consults and home visits across Hong
+            Kong. Reach out on WhatsApp and Mandy will help you understand what
+            fits your situation.
           </p>
         </Reveal>
 

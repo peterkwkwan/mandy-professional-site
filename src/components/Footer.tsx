@@ -6,7 +6,9 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 sm:flex-row sm:items-start sm:justify-between sm:px-8">
         <div>
           <p className="font-display text-xl text-navy">{SITE_NAME}</p>
-          <p className="mt-1 text-sm text-muted">Physiotherapist · Hong Kong</p>
+          <p className="mt-1 text-sm text-muted">
+            Women’s Health Physiotherapist · Hong Kong
+          </p>
         </div>
         <div className="text-sm text-muted sm:text-right">
           <a
